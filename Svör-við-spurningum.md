@@ -2,7 +2,7 @@ Svar 1: Free hosting er eins og nafnið bendir til, frítt hosting fyrir vefsí�
 
 Svar 2: Shared hosting þýðir að þú er að deila einum server með mörgum öðrum vefsíðum til að hosta vefsíðuna þína.
 
-Svar 3:
+Svar 3: Virtual hosting er til að hosta mörg domain name á sama serverinum
 
 Svar 4: Dedicated hosting þýðir að þú ert með þinn eiginn server sem bara vefsíðan þín er á.
 
